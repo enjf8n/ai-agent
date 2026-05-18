@@ -1,0 +1,9 @@
+# NeuroAgent dependencies (on top of base requirements.txt)
+fastapi>=0.110
+uvicorn[standard]>=0.27
+openai>=1.30
+python-dotenv>=1.0
+pydantic>=2.5
+httpx>=0.27
+duckduckgo-search>=6.0
+beautifulsoup4>=4.12
